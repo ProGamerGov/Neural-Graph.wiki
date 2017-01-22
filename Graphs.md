@@ -17,3 +17,11 @@ The "245 style images" graph is made with the same content image, but instead of
 
 
 ---
+
+#Observations: 
+
+* `-normalize_gradients` seems causes the content loss value to increase over time. 
+
+* `-optimizer adam` and `-optimizer lbfgs` create distinct loss graph patterns. 
+
+* Changing the `-style_weight` and `-content_weight` all affect the graph as you would expect.
