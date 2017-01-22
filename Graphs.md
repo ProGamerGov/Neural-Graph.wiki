@@ -1,0 +1,17 @@
+---
+
+
+![](https://i.imgur.com/absiOwx.png)
+
+All the graphs are made with these Neural-Style parameters unless specified: 
+
+`th neural_style_csv.lua -num_iterations 1500 -image_size 640 -print_iter 1 -content_image IMG0022.png -style_image landscape_pallette_knife__by_yegonizer-d8nvfls.jpg -backend cudnn -cudnn_autotune 2>&1 | tee ~/neural-style/control_log.log`
+
+Content Image: https://i.imgur.com/oVfNrjP.jpg
+
+Style Image: https://i.imgur.com/5KTFpQj.jpg
+
+The "245 style images" graph is made with the same content image, but instead of the same style image, it is [made with](https://gist.github.com/ProGamerGov/c1f076d5f3921e390ba500d3fddaaf89) Deviantart user [icko-vic](http://micko-vic.deviantart.com/)'s entire gallery of artwork.
+
+
+---
