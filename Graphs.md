@@ -3,6 +3,8 @@
 
 ![](https://i.imgur.com/absiOwx.png)
 
+Direct link to the graph: https://i.imgur.com/absiOwx.png
+
 All the graphs are made with these Neural-Style parameters unless specified: 
 
 `th neural_style_csv.lua -num_iterations 1500 -image_size 640 -print_iter 1 -content_image IMG0022.png -style_image landscape_pallette_knife__by_yegonizer-d8nvfls.jpg -backend cudnn -cudnn_autotune 2>&1 | tee ~/neural-style/control_log.log`
