@@ -13,7 +13,7 @@ Content Image: https://i.imgur.com/oVfNrjP.jpg
 
 Style Image: https://i.imgur.com/5KTFpQj.jpg
 
-The "245 style images" graph is made with the same content image, but instead of the same style image, it is [made with](https://gist.github.com/ProGamerGov/c1f076d5f3921e390ba500d3fddaaf89) Deviantart user [icko-vic](http://micko-vic.deviantart.com/)'s entire gallery of artwork.
+The "245 style images" graph is made with the same content image, but instead of the same style image, it is [made with](https://gist.github.com/ProGamerGov/c1f076d5f3921e390ba500d3fddaaf89) Deviantart user [micko-vic](http://micko-vic.deviantart.com/)'s entire gallery of artwork.
 
 
 ---
