@@ -42,4 +42,6 @@ This graph showcases the differences between the size of your style image, using
 
 * Changing the `-style_weight` and `-content_weight` all affect the graph as you would expect.
 
+* Each subsequent multires step has a steeper slope than the previous step.
+
 ---
