@@ -25,6 +25,15 @@ Direct link to graph: https://i.imgur.com/su2ohX7.png
 
 ---
 
+![](https://i.imgur.com/MmtXeIc.png)
+
+Direct link to graph: https://i.imgur.com/MmtXeIc.png
+
+This graph showcases the differences between the size of your style image, using [jcjohnson's starry_stanford.sh](https://github.com/jcjohnson/neural-style/blob/master/examples/multigpu_scripts/starry_stanford.sh).
+
+
+---
+
 #Observations: 
 
 * `-normalize_gradients` seems causes the content loss value to increase over time. 
