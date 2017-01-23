@@ -1,5 +1,6 @@
 ---
 
+#Optimizer ADAM VS L-BFGS and Other Miscellaneous Neural-Style Settings:
 
 ![](https://i.imgur.com/absiOwx.png)
 
@@ -18,12 +19,16 @@ The "245 style images" graph is made with the same content image, but instead of
 
 ---
 
+#Style Scale:
+
 ![](https://i.imgur.com/su2ohX7.png)
 
 Direct link to graph: https://i.imgur.com/su2ohX7.png
 
 
 ---
+
+#jcjohnson's starry_stanford.sh:
 
 ![](https://i.imgur.com/MmtXeIc.png)
 
