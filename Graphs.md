@@ -55,4 +55,6 @@ This graph showcases the differences between the size of your style image, using
 
 * Each subsequent multires step has a steeper slope than the previous step.
 
+* The more "smooth" the total loss line on the graph, the better the output?
+
 ---
