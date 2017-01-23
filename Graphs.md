@@ -18,6 +18,13 @@ The "245 style images" graph is made with the same content image, but instead of
 
 ---
 
+![](https://i.imgur.com/su2ohX7.png)
+
+Direct link to graph: https://i.imgur.com/su2ohX7.png
+
+
+---
+
 #Observations: 
 
 * `-normalize_gradients` seems causes the content loss value to increase over time. 
