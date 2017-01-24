@@ -83,4 +83,6 @@ Iterations 00-20 in gif form: https://i.imgur.com/RYGq6KM.gifv
 
 * The more "smooth" the total loss line on the graph, the better the output?
 
+* Neural-Style can correct the loss function after spikes in the graph, but iterations in the spike will look worse if they are saved. So leaving the option open to use an iteration that's a few iterations before or after you target iteration count, will make sure you get the best possible output.
+
 ---
