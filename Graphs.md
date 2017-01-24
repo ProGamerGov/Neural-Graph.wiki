@@ -50,6 +50,8 @@ This graph showcases the differences between the size of your style image, using
 
 ![](https://i.imgur.com/PPuunSp.png)
 
+Direct link to graph: https://i.imgur.com/PPuunSp.png
+
 
 Iteration 1420-1450: https://i.imgur.com/TidQDrZ.gifv
 
