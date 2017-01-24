@@ -58,6 +58,12 @@ Iteration 1420-1450: https://i.imgur.com/TidQDrZ.gifv
 Iteration 1390-1420: https://i.imgur.com/bzf1D9g.gifv
 
 
+Up Close View of a graph composed of a single giant spike:
+
+
+![](https://i.imgur.com/sVWAZEY.png)
+
+Direct link to the graph: https://i.imgur.com/sVWAZEY.png
 
 ---
 
