@@ -65,6 +65,10 @@ Up Close View of a graph composed of a single giant spike:
 
 Direct link to the graph: https://i.imgur.com/sVWAZEY.png
 
+Iterations 00-20: https://i.imgur.com/7HL9XDg.jpg
+
+Iterations 00-20 in gif form: https://i.imgur.com/RYGq6KM.gifv
+
 ---
 
 #Observations: 
