@@ -48,13 +48,9 @@ This graph showcases the differences between the size of your style image, using
 #What do the spikes on the graph mean?
 
 
-Iteration 1420-1450:
+Iteration 1420-1450: https://i.imgur.com/TidQDrZ.gifv
 
-![](https://i.imgur.com/TidQDrZ.gif)
-
-Iteration 1390-1420:
-
-![](https://i.imgur.com/bzf1D9g.gif)
+Iteration 1390-1420: https://i.imgur.com/bzf1D9g.gifv
 
 
 
