@@ -38,7 +38,7 @@ The corresponding Neural-Style outputs at 1500 iterations: https://i.imgur.com/K
 
 Direct link to graph: https://i.imgur.com/MmtXeIc.png
 
-The corresponding Neural-Style outputs: https://i.imgur.com/tZbdldF.jpg,https://i.imgur.com/RL180uh.jpg
+The corresponding Neural-Style outputs: https://i.imgur.com/tZbdldF.jpg, https://i.imgur.com/RL180uh.jpg
 
 This graph showcases the differences between the size of your style image, using [jcjohnson's starry_stanford.sh](https://github.com/jcjohnson/neural-style/blob/master/examples/multigpu_scripts/starry_stanford.sh).
 
