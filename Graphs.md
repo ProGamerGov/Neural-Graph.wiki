@@ -45,6 +45,21 @@ This graph showcases the differences between the size of your style image, using
 
 ---
 
+#What do the spikes on the graph mean?
+
+
+Iteration 1420-1450:
+
+![](https://i.imgur.com/TidQDrZ.gifv)
+
+Iteration 1390-1420:
+
+![](https://i.imgur.com/bzf1D9g.gifv)
+
+
+
+---
+
 #Observations: 
 
 * `-normalize_gradients` seems causes the content loss value to increase over time. 
