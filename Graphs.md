@@ -29,6 +29,8 @@ Direct link to graph: https://i.imgur.com/su2ohX7.png
 
 The corresponding Neural-Style outputs at 1500 iterations: https://i.imgur.com/KexzgTh.png
 
+`th neural_style_csv.lua -num_iterations 1500 -image_size 640 -print_iter 1 -content_image IMG0022.png -style_image landscape_pallette_knife__by_yegonizer-d8nvfls.jpg -style_scale 1 -backend cudnn -cudnn_autotune 2>&1 | tee ~/neural-style/control_log.log`
+
 
 ---
 
