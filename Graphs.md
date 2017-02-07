@@ -75,11 +75,11 @@ Iterations 00-20 in gif form: https://i.imgur.com/RYGq6KM.gifv
 
 #Different `-normalize_gradients` Values:
 
-![](https://i.imgur.com/Vay4q4a.png)
+![](https://i.imgur.com/ChNp74i.png)
 
-Direct link to graphs: https://i.imgur.com/Vay4q4a.png
+Direct link to graphs: https://i.imgur.com/ChNp74i.png
 
-The corresponding Neural-Style outputs at 1500 iterations: https://i.imgur.com/KgzOIDR.png
+The corresponding Neural-Style outputs at 1500 iterations: https://i.imgur.com/3gKyPpM.png
 
 ---
 
