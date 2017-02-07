@@ -89,6 +89,8 @@ Using: https://github.com/jcjohnson/neural-style/pull/374
 
 * `-normalize_gradients` seems causes the content loss value to increase over time. 
 
+* When one achieves an aesthetically pleasing out while using `-normalize_gradients`, the other parameters are fine tuned to invert the upward content loss trend typically caused by the `-normalize_gradients` parameter.  
+
 * `-optimizer adam` and `-optimizer lbfgs` create distinct loss graph patterns. 
 
 * Changing the `-style_weight` and `-content_weight` all affect the graph as you would expect.
