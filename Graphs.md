@@ -81,6 +81,8 @@ Direct link to graphs: https://i.imgur.com/ChNp74i.png
 
 The corresponding Neural-Style outputs at 1500 iterations: https://i.imgur.com/3gKyPpM.png
 
+Using: https://github.com/jcjohnson/neural-style/pull/374
+
 ---
 
 #Observations: 
