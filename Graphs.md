@@ -1,6 +1,6 @@
 ---
 
-#Optimizer ADAM VS L-BFGS and Other Miscellaneous Neural-Style Settings:
+# Optimizer ADAM VS L-BFGS and Other Miscellaneous Neural-Style Settings:
 
 ![](https://i.imgur.com/absiOwx.png)
 
@@ -21,7 +21,7 @@ The "245 style images" graph is made with the same content image, but instead of
 
 ---
 
-#Style Scale:
+# Style Scale:
 
 ![](https://i.imgur.com/su2ohX7.png)
 
@@ -34,7 +34,7 @@ The corresponding Neural-Style outputs at 1500 iterations: https://i.imgur.com/K
 
 ---
 
-#jcjohnson's starry_stanford.sh:
+# jcjohnson's starry_stanford.sh:
 
 ![](https://i.imgur.com/MmtXeIc.png)
 
@@ -47,7 +47,7 @@ This graph showcases the differences between the size of your style image, using
 
 ---
 
-#What do the spikes on the graph mean?
+# What do the spikes on the graph mean?
 
 
 ![](https://i.imgur.com/PPuunSp.png)
@@ -73,7 +73,7 @@ Iterations 00-20 in gif form: https://i.imgur.com/RYGq6KM.gifv
 
 ---
 
-#Different `-normalize_gradients` Values:
+# Different `-normalize_gradients` Values:
 
 ![](https://i.imgur.com/ChNp74i.png)
 
@@ -85,7 +85,7 @@ Using: https://github.com/jcjohnson/neural-style/pull/374
 
 ---
 
-#Observations: 
+# Observations: 
 
 * `-normalize_gradients` seems causes the content loss value to increase over time. 
 
